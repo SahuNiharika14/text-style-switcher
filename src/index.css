@@ -1,0 +1,66 @@
+
+
+.fc-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.fc-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+
+.fc-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.fc-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  margin-bottom: 35px;
+}
+
+.fc-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.fc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.fc-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.2s ease;
+}
+
+.fc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.fc-font-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6366f1;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.fc-card p {
+  font-size: 20px;
+  line-height: 1.4;
+}
